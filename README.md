@@ -1,4 +1,6 @@
-# github---demo
-This is nihal padi 
-<br> 
-demo project
+# GitHub---demo
+This is my first repository 
+<br>
+I am Nihal padi 
+
+
